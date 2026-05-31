@@ -1,0 +1,56 @@
+body{
+    background: url("../Imagenes/Fondo.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+a{
+    font-size: 30px;
+    text-decoration: none;
+    margin: 20px;
+     background:rgb(243, 167, 243);
+     padding: 15px;
+     display: inline-block;
+     color: #000000;
+     box-shadow: 5px 5px 5px#dc5ffc;
+}
+a:hover{
+    box-shadow: 4px 4px 4px #6ff84d;
+    background: #fbff2c;
+    color: aqua;
+}
+a:active{
+    box-shadow: none;
+    background: #7af7fc;
+    color: crimson;
+}
+div{
+    width:50%;
+    background:rgb(91, 175, 224);
+    margin:25px;
+    padding: 5px;
+    border:5px solid #000;
+}
+h1{
+    color: rgb(153, 27, 27);
+    font-size: 45px;
+    font-family: Arial;
+}
+h2{
+    color: rgb(40, 40, 230);
+    font-size: 35px;
+}
+h3{
+    color: rgb(151, 91, 207);
+    font-size: 20px;
+}
+
+img{
+    width: 350px;
+    height: 250px;
+    margin: 20px;
+    border-radius: 25px;
+    border: 10px solid #080808;
+}
+
